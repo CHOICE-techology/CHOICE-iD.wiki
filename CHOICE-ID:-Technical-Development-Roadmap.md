@@ -51,6 +51,7 @@ This architecture leverages Arbitrum’s scalable rollup technology (see
 for context on similar proposals) and integrates cutting‑edge AI and biometric innovations to drive decentralized identity management.
 
 4. Technical Development Roadmap
+
 Q1 25 - Phase 1 – Conceptualization and Research (0–6 months)
 Market & Technical Analysis:
 Assess current decentralized identity initiatives and biometric authentication solutions.
@@ -61,6 +62,7 @@ Prototype AI & Biometric Modules:
 Build initial prototypes of the local AI engine and AR/XR biometric verification using sample datasets.
 Early Partnerships:
 Engage with educational institutions, biometric technology providers, and industry groups focused on D&I.
+
 Q3 25 - Phase 2 – Core Development and MVP Pilot (6–12 months)
 Smart Contract Development:
 Code and deploy Credential Registry and Reputation Ledger contracts on the ARBitrum testnet.
@@ -72,6 +74,7 @@ Pilot Program Launch:
 Conduct a closed‑beta pilot with selected partners to test full data flows and biometric authentication.
 Security Audits:
 Undergo third‑party audits for both smart contracts and biometric/AI modules.
+
 Q4 25 - Phase 3 – Beta Launch and Ecosystem Integration (12–18 months)
 Public Testnet Deployment:
 Launch CHOICE ID on ARBitrum’s testnet; gather feedback and refine the reputation scoring and biometric systems.
@@ -81,6 +84,7 @@ DAO Governance Implementation:
 Establish a decentralized governance model to manage system updates and parameter adjustments.
 Enhanced Privacy Measures:
 Incorporate advanced zero‑knowledge proofs for on‑chain verification of biometric and reputation data.
+
 Phase 4 – Mainnet Launch and Scaling (18–24 months)
 Mainnet Deployment:
 Transition all components to ARBitrum mainnet, ensuring robust performance and user experience.
