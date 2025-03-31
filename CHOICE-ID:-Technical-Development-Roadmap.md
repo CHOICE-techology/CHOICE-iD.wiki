@@ -20,6 +20,7 @@ Job Matching & Ecosystem Integration:
 Streamline job application processes by enabling employers to verify candidates’ credentials via a trustless, on‑chain reputation ledger.
 
 3. System Architecture
+
 3.1. Core Components
 Identity Smart Contracts:
 Credential Registry: On‑chain storage for verifiable credentials (e.g., education, professional certificates) recorded on Arbitrum.
@@ -36,6 +37,7 @@ User Interface & Mobile Wallet:
 A decentralized application (dApp) that allows users to manage their digital identity, view reputation scores, and interact with job marketplaces.
 Job Marketplace Integration:
 A module that enables employers to query the on‑chain reputation ledger and verify candidates’ credentials seamlessly.
+
 3.2. Data Flow
 Credential Issuance:
 Educational institutions and certification bodies issue verifiable credentials off‑chain; these are hashed and recorded via the Credential Registry on Arbitrum.
